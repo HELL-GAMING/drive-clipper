@@ -1,0 +1,20 @@
+# personal / sensitive: never commit
+cookies/
+Cookies.txt
+cookies.txt
+settings.json
+error.log
+cache/
+Output/
+intro_cache/
+/*.gif
+# build output
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+# third-party binaries
+ffmpeg.exe
+ffmpeg/
+*.zip
