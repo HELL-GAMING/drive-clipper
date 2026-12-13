@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/d5e59dcc-7e5d-4af6-b005-54e9114592a5
+
 # Drive Clipper
 
 Cut just a segment out of a huge shared Google Drive video **without downloading the whole file**.
