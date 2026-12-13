@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/d5e59dcc-7e5d-4af6-b005-54e9114592a5
-
 # Drive Clipper
 
 Cut just a segment out of a huge shared Google Drive video **without downloading the whole file**.
@@ -9,6 +5,8 @@ Paste the link, set a start and end time, and Drive Clipper fetches only the par
 it as a video file.
 
 > Not affiliated with, endorsed by or sponsored by Google. "Google Drive" is a trademark of Google LLC.
+
+https://github.com/user-attachments/assets/d5e59dcc-7e5d-4af6-b005-54e9114592a5
 
 ## Features
 - Queue several cuts from one video, rename them, pause and resume
