@@ -9,8 +9,9 @@ python -m PyInstaller --noconfirm --clean --windowed --name "Drive Clipper" ^
   --add-data "assets;assets" drive_clip.py || goto :err
 echo [3/5] Getting ffmpeg...
 if not exist ffmpeg.exe (
-  curl -L -o ffmpeg.zip https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip || goto :err
-  tar -xf ffmpeg.zip --strip-components=2 --wildcards "*/bin/ffmpeg.exe" || goto :err
+  if not exist ffmpeg.zip curl -L -o ffmpeg.zip https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip || goto :err
+  powershell -NoProfile -Command "Expand-Archive -Force ffmpeg.zip ffmpeg_tmp; Copy-Item (Get-ChildItem ffmpeg_tmp -Recurse -Filter ffmpeg.exe | Select-Object -First 1).FullName ffmpeg.exe; Remove-Item ffmpeg_tmp -Recurse -Force" || goto :err
+  if not exist ffmpeg.exe goto :err
   del ffmpeg.zip
 )
 copy /y ffmpeg.exe "dist\Drive Clipper\ffmpeg.exe" >nul
